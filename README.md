@@ -1,7 +1,7 @@
 # buildQt 从源代码自动构建Qt
 
 ## 说明
-1. 本项目的主要目的是从源代码构建Qt的二进制版本(使用GithubActions自动构建)
+1. 本项目的主要目的是从源代码构建Qt的二进制版本(使用Github Actions自动构建)
 2. 主要针对开源版本的Qt版本
 3. 主要构建`Windows版本`(使用`MinGW64`编译器)
 4. 在GitHub Actions页面手动运行`build_Qt_LTS`工作流，选择一个Qt版本后只会构建该版本对应产物(`shared/full`、`shared/RP`、`static/full`、`static/RP`)
