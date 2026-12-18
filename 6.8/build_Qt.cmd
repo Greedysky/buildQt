@@ -14,7 +14,7 @@ set "FLAVOR=%~2"
 if /i not "%LINK_MODE%"=="shared" if /i not "%LINK_MODE%"=="static" goto :usage
 if /i not "%FLAVOR%"=="full" if /i not "%FLAVOR%"=="rp" goto :usage
 
-set "QT_VERSION=6.8.5"
+set "QT_VERSION=6.8.6"
 set "FLAVOR_SUFFIX="
 if /i "%FLAVOR%"=="rp" set "FLAVOR_SUFFIX=_RP"
 set "STATIC_RUNTIME="
